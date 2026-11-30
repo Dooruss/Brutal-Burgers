@@ -1,8 +1,7 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
-using UnityEngine.InputSystem.UI;
 
-[RequireComponent(typeof(CharacterController))]
+[RequireComponent(typeof(CharacterController), typeof(Rigidbody))]
 public class PlayerController : MonoBehaviour
 {
     [SerializeField] private float WalkSpeed = 5.5f;
@@ -16,6 +15,7 @@ public class PlayerController : MonoBehaviour
 
     private Camera mainCamera;
     private CharacterController characterController;
+    private Rigidbody playerRigidbody;
 
     private InputAction moveInput;
     private InputAction runInput;
@@ -24,6 +24,7 @@ public class PlayerController : MonoBehaviour
 
     private float currentMoveSpeed = 0f;
     private Vector3 moveDirection = Vector3.zero;
+    private float verticalVelocity = 0f;
     private float lookAngle = 0f;
     //private bool jumped = false;
 
@@ -32,13 +33,17 @@ public class PlayerController : MonoBehaviour
     {
         mainCamera = GetComponentInChildren<Camera>();
         characterController = GetComponent<CharacterController>();
+        playerRigidbody = GetComponent<Rigidbody>();
+        playerRigidbody.isKinematic = true;
+        playerRigidbody.useGravity = false;
+        playerRigidbody.detectCollisions = true;
 
         moveInput = InputSystem.actions.FindAction("Move");
         runInput = InputSystem.actions.FindAction("Sprint");
         //jumpInput = InputSystem.actions.FindAction("Jump");
         clickInput = InputSystem.actions.FindAction("Interact");
 
-        Cursor.lockState = CursorLockMode.Locked;
+      //  Cursor.lockState = CursorLockMode.Locked;
         Cursor.visible = false;
 
         currentMoveSpeed = WalkSpeed;
@@ -65,16 +70,16 @@ public class PlayerController : MonoBehaviour
         Vector3 forward = transform.TransformDirection(Vector3.forward);
         Vector3 right = transform.TransformDirection(Vector3.right);
 
-        float oldY = moveDirection.y;
-
         Vector2 newSpeed = new Vector2(moveVector.y * currentMoveSpeed, moveVector.x * currentMoveSpeed);
 
         moveDirection = (forward * newSpeed.x) + (right * newSpeed.y);
-       // moveDirection.y = (jumped && characterController.isGrounded) ? JumpForce : oldY;
+        // moveDirection.y = (jumped && characterController.isGrounded) ? JumpForce : verticalVelocity;
 
-        if (!characterController.isGrounded)
-            moveDirection.y -= Gravity * Time.deltaTime;
+        if (characterController.isGrounded && verticalVelocity < 0f)
+            verticalVelocity = -2f;
 
+        verticalVelocity -= Gravity * Time.deltaTime;
+        moveDirection.y = verticalVelocity;
 
         characterController.Move(moveDirection * Time.deltaTime);
     }
@@ -93,8 +98,4 @@ public class PlayerController : MonoBehaviour
     //    jumped = true;
     //}
 
-    private void PickUp(Vector2 mouseDelta) 
-    {
-        
-    }
 }

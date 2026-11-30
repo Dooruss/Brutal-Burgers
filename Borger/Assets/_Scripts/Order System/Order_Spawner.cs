@@ -1,6 +1,6 @@
+using System;
 using System.Collections.Generic;
 using UnityEngine;
-using static UnityEditor.ShaderGraph.Internal.KeywordDependentCollection;
 
 public class Order_Spawner : MonoBehaviour
 {
@@ -15,6 +15,10 @@ public class Order_Spawner : MonoBehaviour
     private float SpawnCooldown = 1f;
     private float CooldownMultiplier = 1;
     Order_Spawner Instance;
+
+    [Header("Current Order on Screen")]
+    [SerializeField] private GameObject MainCanvas;
+    [SerializeField] private GameObject[] OrderOptions;
 
     private void Start()
     {
@@ -35,10 +39,34 @@ public class Order_Spawner : MonoBehaviour
         checkOverlap();
     }
 
+    #region Picking A order 
+
+    public void PickOrder()
+    {
+        // If order clicked find the order and remove it from the list of orders on screen , figure out if it has 1 2 or 3 items and then 
+        // use Orderoptions 0 to 2 (0 is 1 topping , 1 is 2 toppings etc) to put the order on the screen and then remove it from the list of orders on screen
+
+        if (CurrentCustomers.Count > 0)
+        {
+            Cursor.visible = true;
+            GameObject CurrentCustomer = CurrentCustomers[0];
+            Customer_Script CustomerOrder = CurrentCustomer.GetComponent<Customer_Script>();
+            int OrderSize = CustomerOrder.Current_Orders.Count;
+            GameObject OrderToDisplay = OrderOptions[OrderSize - 1];
+            OrderToDisplay.SetActive(true);
+            // Remove the order from the list of orders on screen
+            CurrentCustomers.RemoveAt(0);
+            Destroy(CurrentCustomer);
+        }
+    }
+
+    #endregion
+
+    #region Spawning Customers
     void SpawnCustomer()
     {
         int TheCustomerIndex;
-        TheCustomerIndex = Random.Range(0, CustomerModels.Count);
+        TheCustomerIndex = UnityEngine.Random.Range(0, CustomerModels.Count);
         GameObject SpawningCustomer = Instantiate(CustomerModels[TheCustomerIndex], Canvas.transform);
         SpawnCooldown = baseCooldown * CooldownMultiplier;
         CurrentCustomers.Add(SpawningCustomer);
@@ -60,6 +88,8 @@ public class Order_Spawner : MonoBehaviour
             }
         }
     }
+
+    #endregion
 
     #region removing Customers
     //All customers
