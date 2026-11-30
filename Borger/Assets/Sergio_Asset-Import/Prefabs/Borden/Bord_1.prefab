@@ -161,6 +161,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -8520119847020193787, guid: 11b739e9724965e4792ddd93a59710a3, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 7301738766801530882, guid: 9fbd24cdbf55c654895969930cd8efed, type: 3}
     - target: {fileID: 919132149155446097, guid: 11b739e9724965e4792ddd93a59710a3, type: 3}
       propertyPath: m_Name
       value: Bord_1
@@ -173,6 +177,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Frame
       objectReference: {fileID: 0}
+    - target: {fileID: 8610898141847714006, guid: 11b739e9724965e4792ddd93a59710a3, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 76f2c088325072746a2eff8686101b31, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects:
     - {fileID: -4923621884956650715, guid: 11b739e9724965e4792ddd93a59710a3, type: 3}
