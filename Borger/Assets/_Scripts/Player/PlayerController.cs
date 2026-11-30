@@ -43,7 +43,7 @@ public class PlayerController : MonoBehaviour
         //jumpInput = InputSystem.actions.FindAction("Jump");
         clickInput = InputSystem.actions.FindAction("Interact");
 
-        Cursor.lockState = CursorLockMode.Locked;
+      //  Cursor.lockState = CursorLockMode.Locked;
         Cursor.visible = false;
 
         currentMoveSpeed = WalkSpeed;
