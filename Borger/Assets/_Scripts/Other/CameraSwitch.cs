@@ -1,6 +1,6 @@
 using Unity.IO.LowLevel.Unsafe;
 using UnityEngine;
-[RequireComponent(typeof(Camera))]
+
 public class CameraSwitch : MonoBehaviour
 {
     [SerializeField] private Camera cameraToActivate;
