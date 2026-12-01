@@ -18,7 +18,6 @@ public class Order_Spawner : MonoBehaviour
 
     [Header("Current Order on Screen")]
     [SerializeField] private GameObject MainCanvas;
-    [SerializeField] private GameObject[] OrderOptions;
 
     private void Start()
     {
@@ -52,18 +51,15 @@ public class Order_Spawner : MonoBehaviour
         int OrderSize = CustomerOrder.Current_Orders.Count;
         int index = OrderSize - 3; // remove the 2 buns and extra 1 for the array index
 
-        if (index < 0 || index >= OrderOptions.Length) { Debug.LogError("Invalid order size"); return; }
-        GameObject OrderToDisplay = OrderOptions[index];
-        OrderToDisplay.transform.parent.gameObject.SetActive(true);
-        CurrentCustomers.Remove(ClickedCustomer);
-        Destroy(ClickedCustomer);
+        Debug.Log($"Order size (TOTAL): {OrderSize}, Number of Ingredients: {index}");
 
-        AppearOnScreen();
+        AppearOnScreen(ClickedCustomer);
     }
 
-    private void AppearOnScreen()
+    private void AppearOnScreen(GameObject ClickedCustomer)
     {
-
+        ClickedCustomer.transform.SetParent(MainCanvas.transform, false);
+        CurrentCustomers.Remove(ClickedCustomer);
     }
 
     #endregion
