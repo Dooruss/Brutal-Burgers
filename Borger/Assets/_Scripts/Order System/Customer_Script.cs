@@ -3,7 +3,7 @@ using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
 
-public class Customer_Script : MonoBehaviour
+public class Customer_Script : MonoBehaviour, IPointerClickHandler
 {
     [Header("The Image stuff")]
     [SerializeField] private GameObject Order_Block;
@@ -84,10 +84,11 @@ public class Customer_Script : MonoBehaviour
 
     private void DestroyOrder(bool isServed)
     {
-        if (isServed) {
+        if (isServed)
+        {
             Shifts_System Instance = FindObjectOfType<Shifts_System>();
             Instance.CurrentValue += OrderValue;
-            print("YOU SERVED"); 
+            print("YOU SERVED");
         }
         Destroy(Order_Block);
     }
