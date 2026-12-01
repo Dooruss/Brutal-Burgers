@@ -6,6 +6,7 @@ TagManager:
   tags:
   - Mold
   - Order
+  - Pickupable
   layers:
   - Default
   - TransparentFX

@@ -25,25 +25,19 @@ public class FailWinOrder : MonoBehaviour
         // if item name is same to order name than IndeedNeeded() else return 
         for (int i = 0; i < CurrentOrders.Length; i++)
         {
-            if (NameOfObject == CurrentOrders[i].name) { IndeedNeeded(NameOfObject); }
+            if (NameOfObject == CurrentOrders[i].name) {
+                Customer_Script CustomerOrder = CurrentOrders[i].GetComponent<Customer_Script>();
+                IndeedNeeded(CustomerOrder); 
+            }
         }
-        
-
     }
 
 
-    private void IndeedNeeded(string NameOfObject)
+    private void IndeedNeeded(Customer_Script CustomerOrder)
     {
-        for (int i = 0; i < CurrentOrders.Length; i++)
-        {
-            if (CurrentOrders[i].name == NameOfObject)
-            {
-                Customer_Script CustomerOrder = CurrentOrders[i].GetComponent<Customer_Script>();
-                CustomerOrder.DestroyOrder(true);
-                Debug.Log("Object is in the order");
-                return;
-            }
-        }
+        CustomerOrder.DestroyOrder(true);
+        Debug.Log("Object is in succesfully served");
+        return;
     }
 
 }
