@@ -206,6 +206,30 @@ PrefabInstance:
       propertyPath: Canvas
       value: 
       objectReference: {fileID: 156871972}
+    - target: {fileID: 9093012977913943003, guid: bab814e528057044d9b11d9888f7f089, type: 3}
+      propertyPath: Orders
+      value: 
+      objectReference: {fileID: 551639506}
+    - target: {fileID: 9093012977913943003, guid: bab814e528057044d9b11d9888f7f089, type: 3}
+      propertyPath: MainCanvas
+      value: 
+      objectReference: {fileID: 140001533}
+    - target: {fileID: 9093012977913943003, guid: bab814e528057044d9b11d9888f7f089, type: 3}
+      propertyPath: OrderOptions.Array.size
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 9093012977913943003, guid: bab814e528057044d9b11d9888f7f089, type: 3}
+      propertyPath: 'OrderOptions.Array.data[0]'
+      value: 
+      objectReference: {fileID: 1243894849}
+    - target: {fileID: 9093012977913943003, guid: bab814e528057044d9b11d9888f7f089, type: 3}
+      propertyPath: 'OrderOptions.Array.data[1]'
+      value: 
+      objectReference: {fileID: 531435217}
+    - target: {fileID: 9093012977913943003, guid: bab814e528057044d9b11d9888f7f089, type: 3}
+      propertyPath: 'OrderOptions.Array.data[2]'
+      value: 
+      objectReference: {fileID: 2120411897}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -657,6 +681,11 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 50, y: -30, z: 0}
+--- !u!1 &531435217 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3353034683591004386, guid: b39c6394f07aebd42a6f0033f1195694, type: 3}
+  m_PrefabInstance: {fileID: 881804647}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &551639506
 GameObject:
   m_ObjectHideFlags: 0
@@ -1431,6 +1460,11 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1222848966}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1 &1243894849 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2486502608035646904, guid: c58baf24446a7a944a1aab8db44f48a2, type: 3}
+  m_PrefabInstance: {fileID: 705919632}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1258047365
 GameObject:
   m_ObjectHideFlags: 0
@@ -1978,6 +2012,11 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2120411897 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4331292599258608803, guid: 50e39081e1f1cb04aafc72d46e00942f, type: 3}
+  m_PrefabInstance: {fileID: 877601635}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
