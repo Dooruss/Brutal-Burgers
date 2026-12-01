@@ -1,4 +1,3 @@
-using Unity.IO.LowLevel.Unsafe;
 using UnityEngine;
 
 public class CameraSwitch : MonoBehaviour
@@ -11,7 +10,7 @@ public class CameraSwitch : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
+
     }
 
     // Update is called once per frame
@@ -51,6 +50,16 @@ public class CameraSwitch : MonoBehaviour
         if (other.CompareTag("Player"))
         {
             playerInside = false;
+            Debug.Log("Well ur out");
+        }
+     
+            Debug.Log("Camera Switch Triggered");
+            if (cameraToActivate != null && cameraToDeactivate != null)
+            {
+                cameraToActivate.enabled = false;
+                cameraToDeactivate.enabled = true;
+                
+            }
         }
     }
-}
+
