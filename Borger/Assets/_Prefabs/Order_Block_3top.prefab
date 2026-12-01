@@ -204,7 +204,7 @@ GameObject:
   - component: {fileID: 3010012958519087641}
   m_Layer: 5
   m_Name: Order_Block_3top
-  m_TagString: Untagged
+  m_TagString: Order
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -281,6 +281,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Customer_Script
   Order_Block: {fileID: 4331292599258608803}
+  Instance: {fileID: 0}
   Buns:
   - {fileID: -8056689923684735573, guid: 6cc3674dba379f14697bb379d9ba30bf, type: 3}
   - {fileID: 1321634894, guid: 6cc3674dba379f14697bb379d9ba30bf, type: 3}

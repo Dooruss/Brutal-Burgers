@@ -82,7 +82,7 @@ public class Customer_Script : MonoBehaviour, IPointerClickHandler
         DestroyOrder(false);
     }
 
-    private void DestroyOrder(bool isServed)
+    public void DestroyOrder(bool isServed)
     {
         if (isServed)
         {

@@ -5,6 +5,7 @@ TagManager:
   serializedVersion: 3
   tags:
   - Mold
+  - Order
   layers:
   - Default
   - TransparentFX
