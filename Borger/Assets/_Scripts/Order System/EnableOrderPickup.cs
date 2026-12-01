@@ -8,7 +8,7 @@ public class EnableOrderPickup : MonoBehaviour
 
     private void Update()
     {
-        if (PlayerCamera.enabled == false) { OrderObject.SetActive(true); Cursor.visible = true; } 
+        if (PlayerCamera.enabled == false ) { OrderObject.SetActive(true); Cursor.visible = true; } 
         else if (PlayerCamera.enabled == true) { OrderObject.SetActive(false); Cursor.visible = false; }
     }
 }

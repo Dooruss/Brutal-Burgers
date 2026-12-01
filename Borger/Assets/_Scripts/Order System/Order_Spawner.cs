@@ -18,7 +18,6 @@ public class Order_Spawner : MonoBehaviour
 
     [Header("Current Order on Screen")]
     [SerializeField] private GameObject MainCanvas;
-    [SerializeField] private GameObject[] OrderOptions;
 
     private void Start()
     {
@@ -41,23 +40,26 @@ public class Order_Spawner : MonoBehaviour
 
     #region Picking A order 
 
-    public void PickOrder()
+    public void PickOrder(GameObject ClickedCustomer)
     {
         // If order clicked find the order and remove it from the list of orders on screen , figure out if it has 1 2 or 3 items and then 
         // use Orderoptions 0 to 2 (0 is 1 topping , 1 is 2 toppings etc) to put the order on the screen and then remove it from the list of orders on screen
+        if (ClickedCustomer == null) { Debug.LogError("ClickedCustomer is null"); return; }
+        Customer_Script CustomerOrder = ClickedCustomer.GetComponent<Customer_Script>();
+        if (CustomerOrder == null) { Debug.LogError("CustomerOrder is null"); return; }
 
-        if (CurrentCustomers.Count > 0)
-        {
-            Cursor.visible = true;
-            GameObject CurrentCustomer = CurrentCustomers[0];
-            Customer_Script CustomerOrder = CurrentCustomer.GetComponent<Customer_Script>();
-            int OrderSize = CustomerOrder.Current_Orders.Count;
-            GameObject OrderToDisplay = OrderOptions[OrderSize - 1];
-            OrderToDisplay.SetActive(true);
-            // Remove the order from the list of orders on screen
-            CurrentCustomers.RemoveAt(0);
-            Destroy(CurrentCustomer);
-        }
+        int OrderSize = CustomerOrder.Current_Orders.Count;
+        int index = OrderSize - 3; // remove the 2 buns and extra 1 for the array index
+
+        Debug.Log($"Order size (TOTAL): {OrderSize}, Number of Ingredients: {index}");
+
+        AppearOnScreen(ClickedCustomer);
+    }
+
+    private void AppearOnScreen(GameObject ClickedCustomer)
+    {
+        ClickedCustomer.transform.SetParent(MainCanvas.transform, false);
+        CurrentCustomers.Remove(ClickedCustomer);
     }
 
     #endregion
@@ -68,6 +70,10 @@ public class Order_Spawner : MonoBehaviour
         int TheCustomerIndex;
         TheCustomerIndex = UnityEngine.Random.Range(0, CustomerModels.Count);
         GameObject SpawningCustomer = Instantiate(CustomerModels[TheCustomerIndex], Canvas.transform);
+
+        Customer_Script script = SpawningCustomer.GetComponent<Customer_Script>();
+        script.Instance = this;
+
         SpawnCooldown = baseCooldown * CooldownMultiplier;
         CurrentCustomers.Add(SpawningCustomer);
     }

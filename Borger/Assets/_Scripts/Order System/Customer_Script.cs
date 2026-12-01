@@ -1,12 +1,13 @@
-using UnityEngine;
-using UnityEngine.UI;
 using System.Collections.Generic;
-using System;
+using UnityEngine;
+using UnityEngine.EventSystems;
+using UnityEngine.UI;
 
-public class Customer_Script : MonoBehaviour
+public class Customer_Script : MonoBehaviour, IPointerClickHandler
 {
     [Header("The Image stuff")]
     [SerializeField] private GameObject Order_Block;
+    public Order_Spawner Instance;
     [SerializeField] private List<Sprite> Buns = new();
     [Tooltip("Any ingredient for the burger here (sprites)")]
     [SerializeField] private Sprite[] Ingredients;
@@ -26,6 +27,13 @@ public class Customer_Script : MonoBehaviour
         OrderTime = Base_OrderTime;
         GetOrder();
     }
+
+    public void OnPointerClick(PointerEventData eventData)
+    {
+        Debug.Log("Clicked on customer");
+        Instance.PickOrder(gameObject);
+    }
+
 
     #region Order Generation
 
@@ -74,12 +82,13 @@ public class Customer_Script : MonoBehaviour
         DestroyOrder(false);
     }
 
-    private void DestroyOrder(bool isServed)
+    public void DestroyOrder(bool isServed)
     {
-        if (isServed) {
+        if (isServed)
+        {
             Shifts_System Instance = FindObjectOfType<Shifts_System>();
             Instance.CurrentValue += OrderValue;
-            print("YOU SERVED"); 
+            print("YOU SERVED");
         }
         Destroy(Order_Block);
     }
