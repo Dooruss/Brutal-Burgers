@@ -1504,6 +1504,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnableOrderPickup
   PlayerCamera: {fileID: 910803670}
+  CounterCamera: {fileID: 1405713267}
   OrderObject: {fileID: 551639506}
 --- !u!1 &1405713264
 GameObject:
