@@ -67,7 +67,8 @@ public class Customer_Script : MonoBehaviour, IPointerClickHandler
             if (Current_Orders[0] && !gameObject.name.Contains("ORDER_"))
             {
                 gameObject.name = "ORDER_" + Current_Orders[i].gameObject.name;
-            }else
+            }
+            else
             {
                 gameObject.name = gameObject.name + Current_Orders[i].gameObject.name;
             }
@@ -92,16 +93,17 @@ public class Customer_Script : MonoBehaviour, IPointerClickHandler
     #region Ending Order
     void LeavingCustomer()
     {
-        DestroyOrder(false);
+        DestroyOrder(false, null);
     }
 
-    public void DestroyOrder(bool isServed)
+    public void DestroyOrder(bool isServed, GameObject DestroyThis)
     {
         if (isServed)
         {
             Shifts_System Instance = FindObjectOfType<Shifts_System>();
             Instance.CurrentValue += OrderValue;
             print("YOU SERVED");
+            Destroy(DestroyThis);
         }
         Destroy(Order_Block);
     }
