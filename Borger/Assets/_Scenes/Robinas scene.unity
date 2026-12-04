@@ -680,6 +680,111 @@ Camera:
   m_CorrespondingSourceObject: {fileID: 5099310387182361071, guid: 0a6cff8684c07f547bdc5afeeb38229e, type: 3}
   m_PrefabInstance: {fileID: 8703190318609069049}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1125563700
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 6f54b3f730d415f4f9c30e6a0efd563e, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -3.1175442
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6f54b3f730d415f4f9c30e6a0efd563e, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.33
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6f54b3f730d415f4f9c30e6a0efd563e, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 1.72
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6f54b3f730d415f4f9c30e6a0efd563e, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6f54b3f730d415f4f9c30e6a0efd563e, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6f54b3f730d415f4f9c30e6a0efd563e, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6f54b3f730d415f4f9c30e6a0efd563e, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6f54b3f730d415f4f9c30e6a0efd563e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6f54b3f730d415f4f9c30e6a0efd563e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6f54b3f730d415f4f9c30e6a0efd563e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 6f54b3f730d415f4f9c30e6a0efd563e, type: 3}
+      propertyPath: m_Name
+      value: Tong creature Anim
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 6f54b3f730d415f4f9c30e6a0efd563e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1125563704}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 6f54b3f730d415f4f9c30e6a0efd563e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1125563705}
+  m_SourcePrefab: {fileID: 100100000, guid: 6f54b3f730d415f4f9c30e6a0efd563e, type: 3}
+--- !u!1 &1125563701 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 6f54b3f730d415f4f9c30e6a0efd563e, type: 3}
+  m_PrefabInstance: {fileID: 1125563700}
+  m_PrefabAsset: {fileID: 0}
+--- !u!95 &1125563704
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1125563701}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: c9bb1648b32adef468f44569774cbed9, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &1125563705
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1125563701}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e907ec9275d7794a8fab24955397650, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::cut
+  RB: {fileID: 0}
+  isCut: 0
+  creatureanim: {fileID: 1125563704}
 --- !u!1 &2019650376
 GameObject:
   m_ObjectHideFlags: 0
@@ -1094,3 +1199,4 @@ SceneRoots:
   - {fileID: 8972061611634892233}
   - {fileID: 2019650380}
   - {fileID: 2026275878}
+  - {fileID: 1125563700}

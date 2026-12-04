@@ -4,12 +4,13 @@ using UnityEngine.Animations;
 public class cut : MonoBehaviour
 {
     private bool canCut = false;
-    [SerializeField] private GameObject RB;
+    [SerializeField] private Rigidbody RB;
     public bool isCut = false;
+    [SerializeField] Animator creatureanim;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    void Awake()
     {
-        
+        creatureanim = GetComponent<Animator>();
     }
 
     // Update is called once per frame
