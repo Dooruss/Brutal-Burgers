@@ -171,12 +171,13 @@ MonoBehaviour:
   - {fileID: -8056689923684735573, guid: 6cc3674dba379f14697bb379d9ba30bf, type: 3}
   - {fileID: 1321634894, guid: 6cc3674dba379f14697bb379d9ba30bf, type: 3}
   Ingredients:
-  - {fileID: 1951888022, guid: edc4ab4978953df4eae261fdc850b6e2, type: 3}
+  - {fileID: -5274399447133762104, guid: edc4ab4978953df4eae261fdc850b6e2, type: 3}
   - {fileID: 594570774, guid: edc4ab4978953df4eae261fdc850b6e2, type: 3}
+  - {fileID: -1382176034, guid: edc4ab4978953df4eae261fdc850b6e2, type: 3}
   Current_Orders: []
   OrderParent: {fileID: 4915159876355019653}
   Loadbar: {fileID: 6015770649855415961}
-  Base_OrderTime: 15
+  Base_OrderTime: 100
   OrderValue: 100
 --- !u!1 &4642907214982213872
 GameObject:
