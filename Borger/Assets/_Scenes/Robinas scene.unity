@@ -224,6 +224,7 @@ MonoBehaviour:
   current: 0
   target: 15
   progressBar: {fileID: 2063525469}
+  Player: {fileID: 1071738752}
 --- !u!54 &32268979
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -853,6 +854,11 @@ Camera:
   m_CorrespondingSourceObject: {fileID: 5099310387182361071, guid: 0a6cff8684c07f547bdc5afeeb38229e, type: 3}
   m_PrefabInstance: {fileID: 8703190318609069049}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1071738752 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5852283089702051045, guid: 0a6cff8684c07f547bdc5afeeb38229e, type: 3}
+  m_PrefabInstance: {fileID: 8703190318609069049}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1125563700
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1328,7 +1334,7 @@ MonoBehaviour:
   m_FillMethod: 0
   m_FillAmount: 0
   m_FillClockwise: 1
-  m_FillOrigin: 0
+  m_FillOrigin: 1
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
 --- !u!222 &2063525470
