@@ -1,0 +1,39 @@
+using UnityEngine;
+
+public class cooking : MonoBehaviour
+{
+    [SerializeField] private bool isCooked = false;
+    [SerializeField] float current = 0;
+    [SerializeField] float target = 5;
+    float progress => current / target;
+
+
+    private void OnCollisionEnter(Collision collision)
+    {
+        Debug.Log("Collided with: " + collision.gameObject.name);
+        if (collision.gameObject.CompareTag("Stove") && !isCooked)
+        {
+            current += Time.deltaTime;
+            if (current >= target)
+            {
+                Debug.Log(current);
+                isCooked = true;
+                Debug.Log("Cooked!");
+            }
+        }
+    }
+
+    private void OnCollisionStay(Collision collision)
+    {
+        if (collision.gameObject.CompareTag("Stove") && !isCooked)
+        {
+            current += Time.deltaTime;
+            if (current >= target)
+            {
+                Debug.Log(current);
+                isCooked = true;
+                Debug.Log("Cooked!");
+            }
+        }
+    }
+}
