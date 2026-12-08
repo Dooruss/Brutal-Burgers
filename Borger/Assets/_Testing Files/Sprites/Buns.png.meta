@@ -102,7 +102,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Top_Bun_
+      name: Top_Bun
       rect:
         serializedVersion: 2
         x: 87
@@ -161,7 +161,7 @@ TextureImporter:
     nameFileIdTable:
       0: -8056689923684735573
       Bottom_Bun_: 1321634894
-      Top_Bun_: -8056689923684735573
+      Top_Bun: -8056689923684735573
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
