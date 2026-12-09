@@ -6,6 +6,9 @@ using UnityEngine;
 public class Dialogue_System : MonoBehaviour
 {
     public TextMeshProUGUI DialogueText;
+    public TextMeshProUGUI CharachterNameText;
+
+    public DialogueText[] AllDialogue;
     public string[] DialogueLines;
     public float textSpeed;
     private int index;
@@ -53,6 +56,10 @@ public class Dialogue_System : MonoBehaviour
         {
             index++;
             DialogueText.text = string.Empty;
+            if (CharachterNameText.text != AllDialogue[DialogueLines[index]].CharachterName)
+            {
+                CharachterNameText.text = AllDialogue[DialogueLines[index]].CharachterName;
+            }
             StartCoroutine(TypeLine());
         }
         else
