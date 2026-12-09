@@ -44,6 +44,8 @@ public class SliceObject : MonoBehaviour
     {
         Rigidbody rigidBody = slicedObject.AddComponent<Rigidbody>();
         MeshCollider collider = slicedObject.AddComponent<MeshCollider>();
+        slicedObject.AddComponent<Pickup>();
+        slicedObject.tag = "Pickupable";
         collider.convex = true;
         rigidBody.AddExplosionForce(cutForce, slicedObject.transform.position, 1);
     }
