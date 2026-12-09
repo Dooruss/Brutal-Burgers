@@ -6,6 +6,7 @@ using UnityEngine.InputSystem;
 
 public class SliceObject : MonoBehaviour
 {
+    [Header("THIS SCRIPT ONLY WORKS WHEN THE OBJECT ISNT PARENTED")]
     public Transform planeDebug;
     public GameObject target;
     public Material CrossSectionMaterial;
