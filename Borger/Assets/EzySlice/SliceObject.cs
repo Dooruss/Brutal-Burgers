@@ -1,0 +1,49 @@
+using UnityEngine;
+using System.Collections;
+using System.Collections.Generic;
+using EzySlice;
+using UnityEngine.InputSystem;
+
+public class SliceObject : MonoBehaviour
+{
+    public Transform planeDebug;
+    public GameObject target;
+    public Material CrossSectionMaterial;
+    public float cutForce = 2000;
+
+    void Start()
+    {
+
+    }
+    void Update()
+    {
+        if (Keyboard.current.spaceKey.wasPressedThisFrame)
+        {
+            Slice(target);
+        }
+    }
+
+    public void Slice(GameObject target)
+    {
+        SlicedHull hull = target.Slice(planeDebug.position, planeDebug.up);
+
+        if (hull != null)
+        {
+            GameObject upperHull = hull.CreateUpperHull(target, CrossSectionMaterial);
+            SetupSlicedComponent(upperHull);
+
+            GameObject lowerHull = hull.CreateLowerHull(target, CrossSectionMaterial);
+            SetupSlicedComponent(lowerHull);
+
+            Destroy(target);
+        }
+    }
+
+    public void SetupSlicedComponent(GameObject slicedObject)
+    {
+        Rigidbody rigidBody = slicedObject.AddComponent<Rigidbody>();
+        MeshCollider collider = slicedObject.AddComponent<MeshCollider>();
+        collider.convex = true;
+        rigidBody.AddExplosionForce(cutForce, slicedObject.transform.position, 1);
+    }
+}
