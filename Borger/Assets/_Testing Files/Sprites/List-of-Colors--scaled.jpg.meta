@@ -102,7 +102,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Meat_
+      name: List-of-Colors--scaled_0
       rect:
         serializedVersion: 2
         x: 59
@@ -124,7 +124,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Cabbage_
+      name: List-of-Colors--scaled_1
       rect:
         serializedVersion: 2
         x: 250
@@ -146,7 +146,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Bacon_
+      name: List-of-Colors--scaled_2
       rect:
         serializedVersion: 2
         x: 429
@@ -168,10 +168,10 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Onion_
+      name: List-of-Colors--scaled_3
       rect:
         serializedVersion: 2
-        x: 606
+        x: 607
         y: 1751
         width: 143
         height: 137
@@ -190,11 +190,11 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Cheese_
+      name: List-of-Colors--scaled_4
       rect:
         serializedVersion: 2
         x: 253
-        y: 1571
+        y: 1569
         width: 143
         height: 137
       alignment: 0
@@ -212,10 +212,10 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Tomato_
+      name: List-of-Colors--scaled_5
       rect:
         serializedVersion: 2
-        x: 423
+        x: 424
         y: 1575
         width: 143
         height: 137
@@ -247,12 +247,12 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Bacon_: 1951888022
-      Cabbage_: 594570774
-      Cheese_: -1382176034
-      Meat_: -5274399447133762104
-      Onion_: -708772263
-      Tomato_: -1602395988
+      List-of-Colors--scaled_0: -5274399447133762104
+      List-of-Colors--scaled_1: 594570774
+      List-of-Colors--scaled_2: 1951888022
+      List-of-Colors--scaled_3: -708772263
+      List-of-Colors--scaled_4: -1382176034
+      List-of-Colors--scaled_5: -1602395988
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

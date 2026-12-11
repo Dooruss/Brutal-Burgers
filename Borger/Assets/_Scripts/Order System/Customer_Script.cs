@@ -1,13 +1,12 @@
-using System.Collections.Generic;
 using UnityEngine;
-using UnityEngine.EventSystems;
 using UnityEngine.UI;
+using System.Collections.Generic;
+using System;
 
-public class Customer_Script : MonoBehaviour, IPointerClickHandler
+public class Customer_Script : MonoBehaviour
 {
     [Header("The Image stuff")]
     [SerializeField] private GameObject Order_Block;
-    public Order_Spawner Instance;
     [SerializeField] private List<Sprite> Buns = new();
     [Tooltip("Any ingredient for the burger here (sprites)")]
     [SerializeField] private Sprite[] Ingredients;
@@ -28,13 +27,6 @@ public class Customer_Script : MonoBehaviour, IPointerClickHandler
         GetOrder();
     }
 
-    public void OnPointerClick(PointerEventData eventData)
-    {
-        Debug.Log("Clicked on customer");
-        Instance.PickOrder(gameObject);
-    }
-
-
     #region Order Generation
 
     void GetOrder()
@@ -50,28 +42,14 @@ public class Customer_Script : MonoBehaviour, IPointerClickHandler
         {
             // Top bun
             int Max = Buns.Count;
-            Current_Orders[0].sprite = Buns[1];
-            Current_Orders[0].gameObject.name = Buns[0].name;
+            Current_Orders[0].sprite = Buns[0];
             //Toppings
             for (int i = 1; i < Current_Orders.Count - 1; i++)
             {
                 int RandomTopping = UnityEngine.Random.Range(0, Ingredients.Length);
                 Current_Orders[i].sprite = Ingredients[RandomTopping];
-                Current_Orders[i].gameObject.name = Ingredients[RandomTopping].name;
             }
-            Current_Orders[Current_Orders.Count - 1].sprite = Buns[0];
-            Current_Orders[Current_Orders.Count - 1].gameObject.name = Buns[1].name;
-        }
-        for (int i = 0; i < Current_Orders.Count; i++)
-        {
-            if (Current_Orders[0] && !gameObject.name.Contains("ORDER_"))
-            {
-                gameObject.name = "ORDER_" + Current_Orders[i].gameObject.name;
-            }
-            else
-            {
-                gameObject.name = gameObject.name + Current_Orders[i].gameObject.name;
-            }
+            Current_Orders[Current_Orders.Count - 1].sprite = Buns[1];
         }
     }
     #endregion
@@ -93,17 +71,15 @@ public class Customer_Script : MonoBehaviour, IPointerClickHandler
     #region Ending Order
     void LeavingCustomer()
     {
-        DestroyOrder(false, null);
+        DestroyOrder(false);
     }
 
-    public void DestroyOrder(bool isServed, GameObject DestroyThis)
+    private void DestroyOrder(bool isServed)
     {
-        if (isServed)
-        {
+        if (isServed) {
             Shifts_System Instance = FindObjectOfType<Shifts_System>();
             Instance.CurrentValue += OrderValue;
-            print("YOU SERVED");
-            Destroy(DestroyThis);
+            print("YOU SERVED"); 
         }
         Destroy(Order_Block);
     }
