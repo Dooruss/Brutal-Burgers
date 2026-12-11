@@ -20,3 +20,7 @@ MonoBehaviour:
   - Jacub
   - MC
   - Jacub
+  CustomerSprite:
+  - {fileID: -1602395988, guid: edc4ab4978953df4eae261fdc850b6e2, type: 3}
+  - {fileID: 0}
+  - {fileID: -708772263, guid: edc4ab4978953df4eae261fdc850b6e2, type: 3}
