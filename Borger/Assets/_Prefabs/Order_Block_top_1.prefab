@@ -89,7 +89,7 @@ GameObject:
   - component: {fileID: 2129370966798298762}
   m_Layer: 5
   m_Name: Order_Block_top_1
-  m_TagString: Order
+  m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -166,18 +166,16 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Customer_Script
   Order_Block: {fileID: 2486502608035646904}
-  Instance: {fileID: 0}
   Buns:
   - {fileID: -8056689923684735573, guid: 6cc3674dba379f14697bb379d9ba30bf, type: 3}
   - {fileID: 1321634894, guid: 6cc3674dba379f14697bb379d9ba30bf, type: 3}
   Ingredients:
-  - {fileID: -5274399447133762104, guid: edc4ab4978953df4eae261fdc850b6e2, type: 3}
+  - {fileID: 1951888022, guid: edc4ab4978953df4eae261fdc850b6e2, type: 3}
   - {fileID: 594570774, guid: edc4ab4978953df4eae261fdc850b6e2, type: 3}
-  - {fileID: -1382176034, guid: edc4ab4978953df4eae261fdc850b6e2, type: 3}
   Current_Orders: []
   OrderParent: {fileID: 4915159876355019653}
   Loadbar: {fileID: 6015770649855415961}
-  Base_OrderTime: 100
+  Base_OrderTime: 15
   OrderValue: 100
 --- !u!1 &4642907214982213872
 GameObject:
