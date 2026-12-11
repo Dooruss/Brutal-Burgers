@@ -503,15 +503,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Dialogue_System
   DialogueText: {fileID: 1501921939}
   CharachterNameText: {fileID: 1912511847}
-  AllDialogue:
-  - {fileID: 11400000, guid: 6d82a993f337bcf4d93ccdaa7e7109c4, type: 2}
-  DialogueLines:
-  - This is the story of a man named Stanley
-  - Stanley is a normal worker, with a normal job, with a normal life
-  - Stanley was sitting at his desk, where he had the easiest job in his life
-  - On a screen a number or letter would appear, and he'd just have to press it.
-  - But today was unusual, no numbers or letters were appearing for the entire day
-  - And so stanley thought, he got up, and realized that YOU LOST THE GAME
+  AllDialogue: {fileID: 11400000, guid: 6d82a993f337bcf4d93ccdaa7e7109c4, type: 2}
+  DialogueLines: []
   textSpeed: 0.03
 --- !u!1 &1837246827
 GameObject:

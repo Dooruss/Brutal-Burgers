@@ -2,19 +2,29 @@ using System.Collections;
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class Dialogue_System : MonoBehaviour
 {
     public TextMeshProUGUI DialogueText;
     public TextMeshProUGUI CharachterNameText;
 
-    public DialogueText[] AllDialogue;
+    public DialogueText AllDialogue;
     public string[] DialogueLines;
     public float textSpeed;
     private int index;
+    //Sprites
+    [SerializeField] private Image CustomerImage;
+    private bool HasCustomerImage = false;
+
 
     private void Start()
     {
+        for (int i = 0; i < AllDialogue.DialogueLines.Length; i++)
+        {
+            DialogueLines = AllDialogue.DialogueLines;
+        }
+        if (CustomerImage != null) { HasCustomerImage = true; }
         StartDialogue();
     }
 
@@ -38,6 +48,8 @@ public class Dialogue_System : MonoBehaviour
     {
         index = 0;
         DialogueText.text = string.Empty;
+        CharachterNameText.text = AllDialogue.CharachterName[index];
+        if (HasCustomerImage) { CustomerSpriteChange(); }
         StartCoroutine(TypeLine());
     }
 
@@ -56,15 +68,21 @@ public class Dialogue_System : MonoBehaviour
         {
             index++;
             DialogueText.text = string.Empty;
-            if (CharachterNameText.text != AllDialogue[DialogueLines[index]].CharachterName)
-            {
-                CharachterNameText.text = AllDialogue[DialogueLines[index]].CharachterName;
-            }
+            CharachterNameText.text = AllDialogue.CharachterName[index];
+            if (HasCustomerImage) { CustomerSpriteChange(); }
             StartCoroutine(TypeLine());
         }
         else
         {
             gameObject.SetActive(false);
+        }
+    }
+
+    private void CustomerSpriteChange()
+    {
+        if (!CharachterNameText.text.Contains("MC"))
+        {
+            CustomerImage.sprite = AllDialogue.CustomerSprite[index];
         }
     }
 }

@@ -4,5 +4,6 @@ using UnityEngine;
 public class DialogueText : ScriptableObject
 {
     public string[] DialogueLines;
-    public string CharachterName;
+    public string[] CharachterName;
+    public Sprite[] CustomerSprite;
 }
