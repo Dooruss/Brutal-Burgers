@@ -9,7 +9,7 @@ public class Dialogue_System : MonoBehaviour
     public DialogueText AllDialogue;
     public TextMeshProUGUI DialogueText;
     public TextMeshProUGUI CharachterNameText;
-    public string[] DialogueLines;
+    private string[] DialogueLines;
     public float textSpeed;
     private int index;
     //sprites
