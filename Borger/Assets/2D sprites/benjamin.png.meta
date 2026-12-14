@@ -102,13 +102,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: benjamin_3
+      name: benjamin_Cross
       rect:
         serializedVersion: 2
-        x: 92
-        y: 478
-        width: 2088
-        height: 2486
+        x: 2231
+        y: 298
+        width: 2241
+        height: 2698
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -117,42 +117,42 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: c9c0e55ab36e60d44aeddb348388d54d
-      internalID: -5819589
+      spriteID: 63a41b8eaa7f9b846a1d4940c8238639
+      internalID: -1876717130
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: benjamin_4
+      name: benjamin_Hide
       rect:
         serializedVersion: 2
-        x: 2278
-        y: 338
-        width: 1754
-        height: 2626
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        x: 4676
+        y: 187
+        width: 2241
+        height: 2698
+      alignment: 9
+      pivot: {x: 0.5033075, y: 0.4587988}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 78958b3237dbb6247a0c876a7fe20270
-      internalID: 1020769940
+      spriteID: 3563838a8d62ffe45b528955bf8f44d6
+      internalID: 56937829
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: benjamin_5
+      name: Benjamin_Stand
       rect:
         serializedVersion: 2
-        x: 4696
-        y: 195
-        width: 2203
-        height: 2640
+        x: 0
+        y: 298
+        width: 2241
+        height: 2698
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -161,8 +161,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 8a494b2dfa1f1cc478f7265d88b26c10
-      internalID: -1116166332
+      spriteID: 63b3fd7bedbfa204aa9de11905f5b1c8
+      internalID: -271712878
       vertices: []
       indices: 
       edges: []
@@ -185,12 +185,12 @@ TextureImporter:
       - key: SpriteEditor.SliceSettings
         value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":1,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      benjamin_0: 1076932525
-      benjamin_1: 420918315
-      benjamin_2: 485689409
-      benjamin_3: -5819589
+      Benjamin_Stand: 485689409
+      Benjamin_Standard: -5819589
       benjamin_4: 1020769940
       benjamin_5: -1116166332
+      benjamin_Cross: 1076932525
+      benjamin_Hide: 420918315
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

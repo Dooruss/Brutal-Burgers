@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 39ef482e43c8f944e9882b9d4e63279e, type: 3}
+  m_Name: Benjamin_Encounter
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueText
+  DialogueLines:
+  - Well gooday!
+  - Hi! Would you like to order?
+  - No
+  - .....
+  - Of course I want to order you diabetic
+  CharachterName:
+  - Benjamin
+  - MC
+  - Benjamin
+  - MC
+  - Benjamin
+  CustomerSprite:
+  - {fileID: -271712878, guid: 32267386dee92fc47812900fb1b3c4d7, type: 3}
+  - {fileID: 0}
+  - {fileID: -1876717130, guid: 32267386dee92fc47812900fb1b3c4d7, type: 3}
+  - {fileID: 0}
+  - {fileID: 56937829, guid: 32267386dee92fc47812900fb1b3c4d7, type: 3}

@@ -14,7 +14,9 @@ public class Dialogue_System : MonoBehaviour
     private int index;
     //sprites
     private bool HasCustomerImage = false;
+    [Header("Customer Images (PICK ONE)")]
     [SerializeField] private Image CustomerImage;
+    [SerializeField] private SpriteRenderer CustomerImageSprite;
 
 
     private void Start()
@@ -23,7 +25,8 @@ public class Dialogue_System : MonoBehaviour
         {
             DialogueLines = AllDialogue.DialogueLines;
         }
-        if (CustomerImage != null) { HasCustomerImage = true; }
+        if (CustomerImage != null) { HasCustomerImage = true; CustomerImage.sprite = CustomerImageSprite.sprite; }
+        else if (CustomerImageSprite != null) { HasCustomerImage = true; CustomerImageSprite.sprite = CustomerImageSprite.sprite; }
         StartDialogue();
     }
 
@@ -81,7 +84,7 @@ public class Dialogue_System : MonoBehaviour
     {
         if (!CharachterNameText.text.Contains("MC"))
         {
-            CustomerImage.sprite = AllDialogue.CustomerSprite[index];
+            CustomerImageSprite.sprite = AllDialogue.CustomerSprite[index];
         }
     }
 }
