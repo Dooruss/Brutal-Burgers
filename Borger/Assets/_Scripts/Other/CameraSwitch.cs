@@ -6,14 +6,10 @@ public class CameraSwitch : MonoBehaviour
     [SerializeField] private Camera cameraToDeactivate;
 
     private bool playerInside;
+    [Tooltip("Objects to enable when the camera is switched")]
+    public GameObject[] EnablingObjects;
+    public bool EnableCursor;
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-
-    }
-
-    // Update is called once per frame
     void Update()
     {
         if (playerInside && Input.GetKeyDown(KeyCode.F))
@@ -24,6 +20,7 @@ public class CameraSwitch : MonoBehaviour
             {
                 cameraToActivate.enabled = true;
                 cameraToDeactivate.enabled = false;
+                Enable_Objects(true);
             }
         }
         else if (playerInside && Input.GetKeyDown(KeyCode.G))
@@ -31,6 +28,7 @@ public class CameraSwitch : MonoBehaviour
             Debug.Log("Camera Switch Triggered");
             if (cameraToActivate != null && cameraToDeactivate != null)
             {
+                Enable_Objects(false);
                 cameraToActivate.enabled = false;
                 cameraToDeactivate.enabled = true;
             }
@@ -52,14 +50,34 @@ public class CameraSwitch : MonoBehaviour
             playerInside = false;
             Debug.Log("Well ur out");
         }
-     
-            Debug.Log("Camera Switch Triggered");
-            if (cameraToActivate != null && cameraToDeactivate != null)
-            {
-                cameraToActivate.enabled = false;
-                cameraToDeactivate.enabled = true;
-                
-            }
+
+        Debug.Log("Camera Switch Triggered");
+        if (cameraToActivate != null && cameraToDeactivate != null)
+        {
+            cameraToActivate.enabled = false;
+            cameraToDeactivate.enabled = true;
+
+        }
+        Enable_Objects(false);
+    }
+
+    private void Enable_Objects(bool enable)
+    {
+        if (EnableCursor == true)
+        {
+            Cursor.lockState = enable ? CursorLockMode.None : CursorLockMode.Locked;
+            Cursor.visible = enable;
+        } else
+        {
+            Cursor.lockState = CursorLockMode.Locked;
+            Cursor.visible = false;
+        }
+
+        if (EnablingObjects == null || EnablingObjects.Length == 0) { return; }
+        for (int i = 0; i < EnablingObjects.Length; i++)
+        {
+            EnablingObjects[i].SetActive(enable);
         }
     }
+}
 
