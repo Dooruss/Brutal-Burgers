@@ -6,9 +6,8 @@ using UnityEngine.UI;
 
 public class Dialogue_System : MonoBehaviour
 {
-    public DialogueText AllDialogue;
+    public DialogueText Encounter;
     public TextMeshProUGUI DialogueText;
-    public TextMeshProUGUI CharachterNameText;
     private string[] DialogueLines;
     public float textSpeed;
     private int index;
@@ -17,13 +16,16 @@ public class Dialogue_System : MonoBehaviour
     [Header("Customer Images (PICK ONE)")]
     [SerializeField] private Image CustomerImage;
     [SerializeField] private SpriteRenderer CustomerImageSprite;
+    [Header("Charachter Specific stuff")]
+    public Image CharachterNamePlate;
+    public Image CharachterPaper;
 
 
     private void Start()
     {
-        for (int i = 0; i < AllDialogue.DialogueLines.Length; i++)
+        for (int i = 0; i < Encounter.DialogueLines.Length; i++)
         {
-            DialogueLines = AllDialogue.DialogueLines;
+            DialogueLines = Encounter.DialogueLines;
         }
         if (CustomerImage != null) { HasCustomerImage = true; CustomerImage.sprite = CustomerImageSprite.sprite; }
         else if (CustomerImageSprite != null) { HasCustomerImage = true; CustomerImageSprite.sprite = CustomerImageSprite.sprite; }
@@ -50,7 +52,6 @@ public class Dialogue_System : MonoBehaviour
     {
         index = 0;
         DialogueText.text = string.Empty;
-        CharachterNameText.text = AllDialogue.CharachterName[index];
         if (HasCustomerImage) { CustomerSpriteChange(); }
         StartCoroutine(TypeLine());
     }
@@ -70,7 +71,6 @@ public class Dialogue_System : MonoBehaviour
         {
             index++;
             DialogueText.text = string.Empty;
-            CharachterNameText.text = AllDialogue.CharachterName[index];
             CustomerSpriteChange();
             StartCoroutine(TypeLine());
         }
@@ -82,9 +82,11 @@ public class Dialogue_System : MonoBehaviour
 
     private void CustomerSpriteChange()
     {
-        if (!CharachterNameText.text.Contains("MC"))
+        if (!Encounter.CharachterName[index].Contains("MC"))
         {
-            CustomerImageSprite.sprite = AllDialogue.CustomerSprite[index];
+            CustomerImageSprite.sprite = Encounter.CustomerSprite[index];
         }
+        CharachterNamePlate.sprite = Encounter.NamePlateSprite[index];
+        CharachterPaper.sprite = Encounter.CharachterPaperSprite[index];
     }
 }

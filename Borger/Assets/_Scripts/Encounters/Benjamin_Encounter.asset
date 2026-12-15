@@ -30,3 +30,15 @@ MonoBehaviour:
   - {fileID: -1876717130, guid: 32267386dee92fc47812900fb1b3c4d7, type: 3}
   - {fileID: 0}
   - {fileID: 56937829, guid: 32267386dee92fc47812900fb1b3c4d7, type: 3}
+  NamePlateSprite:
+  - {fileID: 21300000, guid: ae9a0b3a28a7deb4ab323f80616087ad, type: 3}
+  - {fileID: 21300000, guid: 86b15ee1d171a4645913add666169a99, type: 3}
+  - {fileID: 21300000, guid: ae9a0b3a28a7deb4ab323f80616087ad, type: 3}
+  - {fileID: 21300000, guid: 86b15ee1d171a4645913add666169a99, type: 3}
+  - {fileID: 21300000, guid: ae9a0b3a28a7deb4ab323f80616087ad, type: 3}
+  CharachterPaperSprite:
+  - {fileID: 21300000, guid: 1248e628ebc10534d88a71b2f4aae5a1, type: 3}
+  - {fileID: 21300000, guid: 7fc0141007989bb488f6b4d7d121feb1, type: 3}
+  - {fileID: 21300000, guid: 1248e628ebc10534d88a71b2f4aae5a1, type: 3}
+  - {fileID: 21300000, guid: 7fc0141007989bb488f6b4d7d121feb1, type: 3}
+  - {fileID: 21300000, guid: 1248e628ebc10534d88a71b2f4aae5a1, type: 3}

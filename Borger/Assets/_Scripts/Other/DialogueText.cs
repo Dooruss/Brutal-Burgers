@@ -6,4 +6,6 @@ public class DialogueText : ScriptableObject
     public string[] DialogueLines;
     public string[] CharachterName;
     public Sprite[] CustomerSprite;
+    public Sprite[] NamePlateSprite;
+    public Sprite[] CharachterPaperSprite;
 }
