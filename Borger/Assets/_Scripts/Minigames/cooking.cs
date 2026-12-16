@@ -9,7 +9,12 @@ public class cooking : MonoBehaviour
     float progress => current / target;
 
     [SerializeField] Image progressBar;
-    [SerializeField] GameObject Player;
+    GameObject Player;
+
+    private void Start()
+    {
+        Player = GameObject.FindGameObjectWithTag("Player");
+    }
 
     private void OnTriggerEnter(Collider other)
     {
@@ -20,25 +25,13 @@ public class cooking : MonoBehaviour
             {
                 Debug.Log(current);
                 isCooked = true;
+                gameObject.name = "Meat_";
                 Debug.Log("Cooked!");
             }
         }
 
     }
 
-    //private void OnCollisionStay(Collision collision)
-    //{
-    //    if (collision.gameObject.CompareTag("Stove") && !isCooked)
-    //    { 
-    //        current += Time.deltaTime;
-    //        if (current >= target)
-    //        {
-    //            Debug.Log(current);
-    //            isCooked = true;
-    //            Debug.Log("Cooked!");
-    //        }
-    //    }
-    //}
     private void OnTriggerStay(Collider other)
     {
         if (other.CompareTag("Stove") && !isCooked)
@@ -50,6 +43,7 @@ public class cooking : MonoBehaviour
             {
                 Debug.Log(current);
                 isCooked = true;
+                gameObject.name = "Meat_";
                 Debug.Log("Cooked!");
             }
         }
@@ -65,5 +59,5 @@ public class cooking : MonoBehaviour
         {
             progressBar.transform.parent.gameObject.SetActive(false);
         }
-    }   
+    }
 }

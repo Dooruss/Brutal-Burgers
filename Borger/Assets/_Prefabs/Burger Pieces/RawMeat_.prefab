@@ -188,27 +188,27 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 87155bfb17042504cb094198d163da7f, type: 3}
       propertyPath: m_LocalScale.x
-      value: 0.7402405
+      value: 0.18629533
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 87155bfb17042504cb094198d163da7f, type: 3}
       propertyPath: m_LocalScale.y
-      value: 0.7402405
+      value: 0.18629533
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 87155bfb17042504cb094198d163da7f, type: 3}
       propertyPath: m_LocalScale.z
-      value: 0.7402405
+      value: 0.18629533
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 87155bfb17042504cb094198d163da7f, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -10.934857
+      value: -25.323
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 87155bfb17042504cb094198d163da7f, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.52
+      value: 0.994
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 87155bfb17042504cb094198d163da7f, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -0.15
+      value: -3.777
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 87155bfb17042504cb094198d163da7f, type: 3}
       propertyPath: m_LocalRotation.w
@@ -238,9 +238,13 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 87155bfb17042504cb094198d163da7f, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 27cfb228da97681489645e0ffb2bf987, type: 2}
     - target: {fileID: 919132149155446097, guid: 87155bfb17042504cb094198d163da7f, type: 3}
       propertyPath: m_Name
-      value: Patty
+      value: RawMeat_
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -303,7 +307,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Pickup
   throwForce: 6
   maxDistance: 3
-  holdDistance: 2
+  holdDistance: 1
 --- !u!54 &6588905868011267401
 Rigidbody:
   m_ObjectHideFlags: 0
