@@ -59,6 +59,8 @@ public class Order_Spawner : MonoBehaviour
     private void AppearOnScreen(GameObject ClickedCustomer)
     {
         ClickedCustomer.transform.SetParent(MainCanvas.transform, false);
+        ClickedCustomer.transform.localScale = new Vector3(0.5f, 0.5f, 0.5f);
+        ClickedCustomer.transform.position = new Vector3(MainCanvas.transform.position.x, MainCanvas.transform.position.y, 0);
         CurrentCustomers.Remove(ClickedCustomer);
     }
 
