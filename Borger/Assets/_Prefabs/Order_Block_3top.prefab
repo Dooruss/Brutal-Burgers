@@ -93,12 +93,12 @@ MonoBehaviour:
   Order_Block: {fileID: 1478126313001072436}
   Instance: {fileID: 0}
   Buns:
-  - {fileID: 1321634894, guid: 6cc3674dba379f14697bb379d9ba30bf, type: 3}
-  - {fileID: -8056689923684735573, guid: 6cc3674dba379f14697bb379d9ba30bf, type: 3}
+  - {fileID: 258162527, guid: 4f102d122c1c5984c8f65430fb2446ff, type: 3}
+  - {fileID: 357278255, guid: 4f102d122c1c5984c8f65430fb2446ff, type: 3}
   Ingredients:
-  - {fileID: 21300000, guid: 5fdb035cd2b709647b9a715bca49af88, type: 3}
-  - {fileID: 21300000, guid: 465c6d52c0610c7438f78899fb2745f8, type: 3}
-  - {fileID: 21300000, guid: 570f02c9d9f58d34d9ea8474604d3710, type: 3}
+  - {fileID: -139694282, guid: 4f102d122c1c5984c8f65430fb2446ff, type: 3}
+  - {fileID: 1827936410, guid: 4f102d122c1c5984c8f65430fb2446ff, type: 3}
+  - {fileID: -1718738308, guid: 4f102d122c1c5984c8f65430fb2446ff, type: 3}
   Current_Orders: []
   OrderParent: {fileID: 5558175984559092437}
   Loadbar: {fileID: 3586989699208825453}

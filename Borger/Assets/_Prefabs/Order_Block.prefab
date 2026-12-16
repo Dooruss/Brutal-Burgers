@@ -168,12 +168,12 @@ MonoBehaviour:
   Order_Block: {fileID: 3353034683591004386}
   Instance: {fileID: 0}
   Buns:
-  - {fileID: 1321634894, guid: 6cc3674dba379f14697bb379d9ba30bf, type: 3}
-  - {fileID: -8056689923684735573, guid: 6cc3674dba379f14697bb379d9ba30bf, type: 3}
+  - {fileID: 258162527, guid: 4f102d122c1c5984c8f65430fb2446ff, type: 3}
+  - {fileID: 357278255, guid: 4f102d122c1c5984c8f65430fb2446ff, type: 3}
   Ingredients:
-  - {fileID: 21300000, guid: 5fdb035cd2b709647b9a715bca49af88, type: 3}
-  - {fileID: 21300000, guid: 465c6d52c0610c7438f78899fb2745f8, type: 3}
-  - {fileID: 21300000, guid: 570f02c9d9f58d34d9ea8474604d3710, type: 3}
+  - {fileID: -139694282, guid: 4f102d122c1c5984c8f65430fb2446ff, type: 3}
+  - {fileID: 1827936410, guid: 4f102d122c1c5984c8f65430fb2446ff, type: 3}
+  - {fileID: -1718738308, guid: 4f102d122c1c5984c8f65430fb2446ff, type: 3}
   Current_Orders: []
   OrderParent: {fileID: 5134080414647032350}
   Loadbar: {fileID: 4187491035033937827}
@@ -470,15 +470,15 @@ RectTransform:
   m_GameObject: {fileID: 5975300796365264861}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 0.715423, y: 0.715423, z: 0.715423}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 4045202426567632932}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 59, y: 446}
-  m_SizeDelta: {x: 902.6138, y: 118.9379}
+  m_AnchoredPosition: {x: -722, y: -22}
+  m_SizeDelta: {x: 3859.6763, y: 2161.3691}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &5529889428948578390
 CanvasRenderer:
@@ -502,17 +502,17 @@ MonoBehaviour:
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
+  m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -5274399447133762104, guid: edc4ab4978953df4eae261fdc850b6e2, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 4561fc7ae2856e343967588f9ebb9d2c, type: 3}
   m_Type: 3
   m_PreserveAspect: 0
   m_FillCenter: 1
-  m_FillMethod: 0
+  m_FillMethod: 4
   m_FillAmount: 1
   m_FillClockwise: 1
   m_FillOrigin: 0

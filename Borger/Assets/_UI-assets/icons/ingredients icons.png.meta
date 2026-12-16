@@ -102,7 +102,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: ingredients icons_0
+      name: Blood_
       rect:
         serializedVersion: 2
         x: 743
@@ -124,7 +124,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ingredients icons_1
+      name: Tongue_
       rect:
         serializedVersion: 2
         x: 1636
@@ -146,7 +146,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ingredients icons_3
+      name: Top_Bun
       rect:
         serializedVersion: 2
         x: 2848
@@ -168,7 +168,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ingredients icons_5
+      name: Cheese_
       rect:
         serializedVersion: 2
         x: 1594
@@ -190,7 +190,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ingredients icons_6
+      name: Lettuce_
       rect:
         serializedVersion: 2
         x: 2833
@@ -278,7 +278,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ingredients icons_10
+      name: Tomato_
       rect:
         serializedVersion: 2
         x: 1617
@@ -300,7 +300,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ingredients icons_11
+      name: Meat_
       rect:
         serializedVersion: 2
         x: 2814
@@ -322,7 +322,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ingredients icons_12
+      name: Bottom_Bun
       rect:
         serializedVersion: 2
         x: 2754
@@ -359,16 +359,16 @@ TextureImporter:
       - key: SpriteEditor.SliceSettings
         value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      ingredients icons_0: -6523972927636936315
-      ingredients icons_1: 404575441
-      ingredients icons_10: 948514590
-      ingredients icons_11: -139694282
-      ingredients icons_12: 258162527
+      Blood_: -6523972927636936315
+      Bottom_Bun: 258162527
+      Cheese_: -1718738308
+      Lettuce_: 1827936410
+      Meat_: -139694282
+      Tomato_: 948514590
+      Tongue_: 404575441
+      Top_Bun: 357278255
       ingredients icons_2: 1405372801
-      ingredients icons_3: 357278255
       ingredients icons_4: 824818051
-      ingredients icons_5: -1718738308
-      ingredients icons_6: 1827936410
       ingredients icons_7: -982028647
       ingredients icons_8: 1971440082
       ingredients icons_9: 850305295
