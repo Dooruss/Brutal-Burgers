@@ -25,7 +25,7 @@ public class cooking : MonoBehaviour
             {
                 Debug.Log(current);
                 isCooked = true;
-                gameObject.name = "Meat_";
+                gameObject.name = "_Meat";
                 Debug.Log("Cooked!");
             }
         }

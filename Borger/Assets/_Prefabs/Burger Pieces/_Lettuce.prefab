@@ -66,7 +66,7 @@ PrefabInstance:
       objectReference: {fileID: 2100000, guid: 3d4643406cdcb65418d452e1253ce8d6, type: 2}
     - target: {fileID: 919132149155446097, guid: 1f3367d9a7fa6714d8d93aa41758f11d, type: 3}
       propertyPath: m_Name
-      value: Lettuce_
+      value: _Lettuce
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 1f3367d9a7fa6714d8d93aa41758f11d, type: 3}
       propertyPath: m_TagString
