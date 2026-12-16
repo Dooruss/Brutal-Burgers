@@ -11,12 +11,24 @@ public class SliceObject : MonoBehaviour
     public GameObject target;
     public Material CrossSectionMaterial;
     public float cutForce = 2000;
+    
 
     void Start()
     {
 
     }
     void Update()
+    {
+        
+    }
+    private void OnTriggerEnter(Collider other)
+    {
+        if (Keyboard.current.spaceKey.wasPressedThisFrame)
+        {
+            Slice(target);
+        }
+    }
+    private void OnTriggerStay(Collider other)
     {
         if (Keyboard.current.spaceKey.wasPressedThisFrame)
         {
@@ -43,6 +55,8 @@ public class SliceObject : MonoBehaviour
     public void SetupSlicedComponent(GameObject slicedObject)
     {
         Rigidbody rigidBody = slicedObject.AddComponent<Rigidbody>();
+        Rigidbody rigidbody = slicedObject.GetComponent<Rigidbody>();
+        rigidbody.useGravity = false;
         MeshCollider collider = slicedObject.AddComponent<MeshCollider>();
         slicedObject.AddComponent<Pickup>();
         slicedObject.tag = "Pickupable";
