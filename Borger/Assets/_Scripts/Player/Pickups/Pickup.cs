@@ -35,6 +35,8 @@ public class Pickup : MonoBehaviour
 
     private void OnMouseDown()
     {
+        if (!enabled) return;
+
         if (tempParent != null)
         {
             distance = Vector3.Distance(this.transform.position, tempParent.transform.position);
@@ -52,6 +54,11 @@ public class Pickup : MonoBehaviour
         {
             Debug.Log("temp parent item not found in scene!");
         }
+    }
+
+    public void Release()
+    {
+        Drop();
     }
 
     private void OnMouseUp()
