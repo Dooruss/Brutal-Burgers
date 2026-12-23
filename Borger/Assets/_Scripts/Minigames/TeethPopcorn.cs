@@ -1,12 +1,13 @@
 using UnityEngine;
-using UnityEngine.InputSystem.LowLevel;
+using System.Collections.Generic;
 
 public class TeethPopcorn : MonoBehaviour
 {
     [Header("Tooth Spawning")]
     [SerializeField] private GameObject ToothPrefab;
     [SerializeField] private Transform ToothSpawnPoint;
-
+    [SerializeField] private float toothRemoveDelay = 1f;
+    private readonly List<GameObject> spawnedTeeth = new List<GameObject>();
     [Header("Movement")]
     [SerializeField] private float moveSpeed = 8f;
     [SerializeField] private float shakeThreshold = 1f;
@@ -57,11 +58,24 @@ public class TeethPopcorn : MonoBehaviour
 
     void LetToothFall()
     {
+        if (toothfallamount >= 5) return; // minigame is done, no more teeth
         if (ToothPrefab == null || ToothSpawnPoint == null) return;
 
-        Instantiate(ToothPrefab, ToothSpawnPoint.position, Quaternion.identity);
+        GameObject tooth = Instantiate(ToothPrefab, ToothSpawnPoint.position, Quaternion.identity);
+        spawnedTeeth.Add(tooth);
         toothfallamount++;
 
+        if (toothfallamount >= 5) RemoveTeeth();
+    }
+
+    private void RemoveTeeth()
+    {
+        foreach (GameObject tooth in spawnedTeeth)
+        {
+            if (tooth != null) Destroy(tooth, toothRemoveDelay);
+        }
+
+        spawnedTeeth.Clear();
     }
 
     private void OnMouseDown()
